@@ -1,0 +1,14 @@
+tensorflow 
+tensorflow-hub 
+opencv-python 
+matplotlib
+
+
+
+# # Make sure you have images in ./images folder
+
+# # For fast detection (recommended on MacBook)
+# python movenet_image_demo.py --model lightning --image_dir ./images --output_dir ./output
+
+# # For higher accuracy (slightly slower)
+# python movenet_image_demo.py --model thunder --image_dir ./images --output_dir ./output
